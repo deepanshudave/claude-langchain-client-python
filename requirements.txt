@@ -1,0 +1,6 @@
+langchain
+langchain-anthropic
+python-dotenv
+pytest
+pytest-mock
+pytest-cov
